@@ -1,0 +1,246 @@
+
+@font-face {
+  font-display: swap;
+  font-family: 'Open Sans';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/open-sans-v44-cyrillic-regular.woff2') format('woff2'); 
+}
+
+@font-face {
+  font-display: swap; 
+  font-family: 'Open Sans';
+  font-style: normal;
+  font-weight: 600;
+  src: url('../fonts/open-sans-v44-cyrillic-600.woff2') format('woff2'); 
+}
+html{
+  box-sizing: border-box;
+}
+*, *::before, *::after{
+  box-sizing: inherit;
+}
+body {
+  font-family: 'Open Sans';
+  font-style: normal;
+  font-size: 16px;
+  line-height: 1.2;
+  font-weight: normal;
+  color: #1D1D1B;
+}
+.rectangle {
+  font-family: 'OpenSans-Regular', sans-serif;
+  font-style: normal;
+  font-size: 12px;
+  width: 1920px;
+  height: 36px;
+  background-color: #F8F8F8;
+  padding-top: 8px;
+  display: flex;
+  justify-content: left;
+}
+.text {
+  line-height: 100%;
+  width: 93px;
+  height: 20px;
+  display: flex;
+  justify-content: center;
+  margin-left: 400px;
+}
+.pl {
+  margin: 3px 0px 5px 8px;
+  width: 65px;
+  height: 12px;
+  top: 11px;
+  left: 428px;
+}
+.img {
+  width: 16px;
+  height: 16px;
+}
+.imcat {
+  width: 19px;
+  height: 12px;
+}
+.magaz {
+  color: #1d1d1b;
+  text-align: left;
+  line-height: 100%;
+  font-weight: 400;
+  position: relative;
+  margin: 3px 0px 5px 99px;
+}
+.div {
+  color: #1d1d1b;
+  text-align: left;
+  line-height: 100%;
+  font-weight: 400;
+  position: relative;
+  margin: 3px 0px 5px 24px;
+  display: flex;
+  justify-content: center;
+}
+.div-rect {
+  width: 412px;
+  height: 48px;
+  position: absolute;
+  top: 70px;
+  left: 592px;
+  border-radius: 3px;
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  font-size: 14px;
+}
+.search{
+  border: 1px #d4d4d4 solid;
+}
+.div-search {
+  justify-content: left;
+  margin: 17px 0px 17px 16px;
+  color: #00000066;
+}
+.nav {
+  width: 1184px;
+  height: 48px;
+  top: 146px;
+  left: 536px;
+  background-color: #1D1D1B;
+  opacity: 2%;
+}
+.elem {
+  width: 178px;
+  height: 16px;
+  top: 162px;
+  left: 560px;
+  display: flex;
+  justify-content: space-between;
+}
+.line {
+  width: 0px;
+  height: 32px;
+  opacity: 4%;
+  top: 154px;
+  left: 1550px;
+  border: 1px #1D1D1B solid;
+}
+.elem1 {
+  width: 162px;
+  height: 16px;
+  top: 162px;
+  left: 762px;
+  display: flex;
+  justify-content: space-between;
+}
+.elem2 {
+  width: 192px;
+  height: 16px;
+  top: 162px;
+  left: 948px;
+  display: flex;
+  justify-content: space-between;
+}
+.elem3 {
+  width: 184px;
+  height: 16px;
+  top: 162px;
+  left: 1164px;
+  display: flex;
+  justify-content: space-between;
+}
+.elem4 {
+  width: 178px;
+  height: 16px;
+  top: 162px;
+  left: 1366px;
+  display: flex;
+  justify-content: space-between;
+}
+.elem5 {
+  width: 140px;
+  height: 16px;
+  top: 162px;
+  left: 1566px;
+  color: #E0001B;
+  display: flex;
+  justify-content: space-between;
+}
+.catalog {
+  width: 136px;
+  height: 48px;
+  top: 146px;
+  left: 400px;
+  color: #FFFFFF;
+  font-size: 16px;
+  background-color: #E0001B;
+  border-radius: 3px 0px 0px 3px;
+  display: flex;
+  align-items: center;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+.div-button {
+  background-color: #E0001B;
+  width: 56px;
+  height: 48px;
+  border-radius: 0px 3px 3px 0px;
+  margin: -1px -1px 0px 0px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.fav {
+  width: 150px;
+  height: 24px;
+  top: 81px;
+  left: 1066px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.fav-div {
+  width: 182px;
+  height: 48px;
+  top: 70px;
+  left: 1050px;
+  color: #1D1D1B;
+  background-color: #1D1D1B;
+  opacity: 4%;
+}
+.compare {
+  width: 108px;
+  height: 24px;
+  top: 81px;
+  left: 1248px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.basket {
+  width: 130px;
+  height: 24px;
+  top: 81px;
+  left: 1390px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.number {
+  color: #696969;
+  text-align: left;
+  line-height: 100%;
+  font-weight: 400;
+  position: relative;
+  margin: 3px 0px 5px 364px;
+}
+.kants {
+  margin-left: 400px;
+  margin-top: 49px;
+}
+.chevron-down {
+  width: 12px;
+  height: 12px;
+  top: 11px;
+  left: 762px;
+  margin-left: 8px;
+}
